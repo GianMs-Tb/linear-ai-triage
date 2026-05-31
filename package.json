@@ -1,0 +1,35 @@
+{
+  "name": "linear-ai-triage",
+  "version": "1.0.0",
+  "description": "AI-Driven Linear Triage Automator — webhook-driven backlog triage with LLMs",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "dev": "node --watch src/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "node --check src/index.js && node --check src/app.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "keywords": [
+    "linear",
+    "webhook",
+    "openai",
+    "anthropic",
+    "triage",
+    "automation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "supertest": "^7.1.1",
+    "vitest": "^3.2.4"
+  }
+}

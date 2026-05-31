@@ -1,0 +1,15 @@
+{
+  "action": "create",
+  "type": "Issue",
+  "createdAt": "2026-05-31T12:00:00.000Z",
+  "data": {
+    "id": "issue-uuid-123",
+    "title": "Login page returns 500 on OAuth callback",
+    "description": "Users cannot sign in via Google. Error started after deploy v2.4.1. Affects production.",
+    "identifier": "ENG-42",
+    "url": "https://linear.app/acme/issue/ENG-42"
+  },
+  "url": "https://linear.app/acme/issue/ENG-42",
+  "webhookTimestamp": 1717156800000,
+  "organizationId": "org-uuid"
+}
